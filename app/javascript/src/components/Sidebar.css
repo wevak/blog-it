@@ -1,0 +1,40 @@
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width: 60px;
+  background-color: #f8f8f8;
+  border-right: 1px solid #e5e5e5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+}
+
+.sidebar-top,
+.sidebar-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.icon-wrapper {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  color: #555;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.icon-wrapper.active,
+.icon-wrapper:hover {
+  background-color: #1b1b1b;
+  color: #fff;
+}
